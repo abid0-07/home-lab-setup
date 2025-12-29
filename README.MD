@@ -2,9 +2,16 @@
 
 A comprehensive cybersecurity project documenting hands-on exercises and practical implementations across various security domains. This home lab serves as a foundation for developing offensive and defensive security skills.
 
+## 🔗 Resources
+
+📁 **[View Full Documentation on Google Drive](https://drive.google.com/drive/folders/1wYMLGWrAkdPlQYMOs_mYjH7D20onQ_ox?usp=drive_link)**
+
+> _Access all screenshots, detailed walkthroughs, and supplementary materials._
+
 ## 📋 Table of Contents
 
 - [🛡️ Home Lab Setup - Cybersecurity Learning Journey](#️-home-lab-setup---cybersecurity-learning-journey)
+  - [🔗 Resources](#-resources)
   - [📋 Table of Contents](#-table-of-contents)
   - [🎯 Overview](#-overview)
   - [🔐 Topics Covered](#-topics-covered)
